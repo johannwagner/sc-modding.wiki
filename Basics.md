@@ -41,7 +41,7 @@ Localization is also supported in Angular. Further Instructions: [Somewhere](htt
 More Information: [Angular Documentation](https://docs.angularjs.org/api/ng/directive).  
 Usage Example in Table: [GitHub](https://github.com/johannwagner/sc-betterstats/blob/06863d087741ee69ba6a63c6cbfbfa2d33aa2d5e/view.html).
 
-    ```html
+```html
 <h1>
     <i class="fa fa-line-chart"></i>
     Example Mod Header
