@@ -55,5 +55,4 @@ Usage Example in Table: [GitHub](https://github.com/johannwagner/sc-betterstats/
 
 If you did everything correcty, you should see the following:
 
-    ![](images/ExampleModPreview.png)
-    <br>
+![](http://imgur.com/Ainp5eT)
