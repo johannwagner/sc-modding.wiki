@@ -52,7 +52,3 @@ Usage Example in Table: [GitHub](https://github.com/johannwagner/sc-betterstats/
     ...
 </div>
 ```
-
-If you did everything correcty, you should see the following:
-
-![](http://imgur.com/Ainp5eT)
