@@ -90,13 +90,13 @@
 
         In most cases you can just type plain text in your view.
 
-        0. Plain Text
+        1. Plain Text
 
         ```html
         Simple Text, which automagically get the style of Startup Company.
         ```
 
-        1. Important Text
+        2. Important Text
 
         ```html
         <b> Important Text </b>
